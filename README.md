@@ -109,9 +109,9 @@ Earthbender/
 - Elmalia Jane S. Diaz ([@EJD222](https://github.com/EJD222))
 - Joshua Benneth P. Daguio ([@JoshDaguio](https://github.com/JoshDaguio))
 
-## License and Disclaimer
+## Copyright and Disclaimer
 
-Copyright © Elmalia Jane S. Diaz and Joshua Benneth P. Daguio. The source code is released under the [MIT License](LICENSE). The license covers the original code only, not third-party characters, names, artwork or other assets.
+Copyright © Elmalia Jane S. Diaz and Joshua Benneth P. Daguio. All rights reserved. Please do not copy, reuse or redistribute this code without permission. This notice covers the original source code only, not third-party characters, names, artwork or other assets.
 
 This is an unofficial student project inspired by Avatar: The Last Airbender, which belongs to Paramount and Nickelodeon. It is not affiliated with or endorsed by them. Icons and images belong to their respective creators.
 
